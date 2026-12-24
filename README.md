@@ -1,0 +1,5 @@
+# FIT4003 - Lap trinh co ban
+
+Sinh vien: Bui Trung Duc - MSSV: 2071020046 - Lop: CNTT 20-02
+
+## Tuan 3 - Phan loai song dien tu
